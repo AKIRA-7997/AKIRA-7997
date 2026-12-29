@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="264" viewBox="0 0 1280 264" role="img" aria-labelledby="title desc">
+  <title id="title">AKIRA — Applied AI, mobile and games</title>
+  <desc id="desc">A geometric wordmark beside a tangerine sun setting behind layers of wireframe mountains.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".15">
+      <stop stop-color="#091323"/>
+      <stop offset=".62" stop-color="#10243c"/>
+      <stop offset="1" stop-color="#0a192d"/>
+    </linearGradient>
+    <radialGradient id="dusk">
+      <stop stop-color="#ff8059" stop-opacity=".44"/>
+      <stop offset=".64" stop-color="#bc5b67" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#a55366" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="disc" x2="0" y2="1">
+      <stop stop-color="#ffe5a2"/>
+      <stop offset=".5" stop-color="#ff9967"/>
+      <stop offset="1" stop-color="#ff555b"/>
+    </linearGradient>
+    <linearGradient id="line" x2="1" y2="0">
+      <stop stop-color="#428bb6" stop-opacity="0"/>
+      <stop offset=".34" stop-color="#53b6d4" stop-opacity=".85"/>
+      <stop offset=".61" stop-color="#ffc19a"/>
+      <stop offset=".89" stop-color="#53b6d4"/>
+      <stop offset="1" stop-color="#438ab2" stop-opacity=".55"/>
+    </linearGradient>
+    <path id="star" d="M0 -6 1 -1 6 0 1 1 0 6 -1 1 -6 0 -1 -1Z"/>
+    <path id="ridge" d="M465 273 C555 248 625 216 686 171 S769 101 810 127 S884 201 954 196 S1048 173 1098 134 S1155 90 1191 105 S1261 169 1338 155"/>
+    <path id="near" d="M460 287 Q606 228 679 209 T808 211 T963 233 T1151 186 T1324 196"/>
+    <clipPath id="frame"><rect width="1280" height="264" rx="16"/></clipPath>
+    <clipPath id="sun">
+      <path d="M820 30H1070V109H820Z M820 111H1070V123H820Z M820 126H1070V136H820Z M820 140H1070V149H820Z M820 154H1070V162H820Z M820 168H1070V174H820Z M820 181H1070V186H820Z"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="264" rx="16" fill="url(#sky)"/>
+    <ellipse cx="948" cy="145" rx="320" ry="238" fill="url(#dusk)"/>
+    <g fill="#c8e6f3">
+      <use xlink:href="#star" x="617" y="101"/>
+      <use xlink:href="#star" x="787" y="42"/>
+      <use xlink:href="#star" x="1109" y="68"/>
+      <use xlink:href="#star" x="1224" y="39"/>
+      <path stroke="#c8e6f3" stroke-width="2.6" stroke-linecap="round" d="M534 51h.1 M714 77h.1 M754 111h.1 M852 60h.1 M1061 97h.1 M1179 51h.1 M1244 96h.1 M561 190h.1"/>
+      <path stroke="#accde1" stroke-linecap="round" d="M487 97h.1 M503 174h.1 M550 136h.1 M577 82h.1 M605 43h.1 M626 153h.1 M643 81h.1 M668 38h.1 M697 122h.1 M742 31h.1 M820 76h.1 M881 26h.1 M1021 51h.1 M1066 28h.1 M1141 36h.1 M1191 86h.1 M1253 69h.1"/>
+    </g>
+    <path d="M653 85l62 -34 -61 36zM1134 86l69 -38 -68 40z" fill="#c5d7eb" opacity=".46"/>
+    <circle cx="948" cy="125" r="83" fill="url(#disc)" clip-path="url(#sun)"/>
+    <path d="M608 218 714 142 766 159 830 124 870 153 904 147 961 178 994 158 1007 162 1051 121 1097 143 1181 108 1280 119V242H608Z" fill="#39344c"/>
+    <path d="m663 190 132 -45 43 19 39 -1 60 29 65 -13 49 -31 40 6 121 -63 68 13v154H663Z" fill="#202c49"/>
+    <path d="M465 273 C555 248 625 216 686 171 S769 101 810 127 S884 201 954 196 S1048 173 1098 134 S1155 90 1191 105 S1261 169 1338 155 V309H460Z" fill="#0f263f"/>
+    <g stroke="url(#line)" fill="none">
+      <use xlink:href="#ridge" stroke-width="2"/>
+      <use xlink:href="#ridge" transform="translate(0 14) scale(1 .95)" opacity=".8"/>
+      <use xlink:href="#ridge" transform="translate(0 30) scale(1 .89)" opacity=".76"/>
+      <use xlink:href="#ridge" transform="translate(0 48) scale(1 .82)" opacity=".7"/>
+      <use xlink:href="#ridge" transform="translate(0 68) scale(1 .74)" opacity=".65"/>
+      <use xlink:href="#ridge" transform="translate(0 90) scale(1 .65)" opacity=".6"/>
+      <use xlink:href="#ridge" transform="translate(0 114) scale(1 .55)" opacity=".53"/>
+      <use xlink:href="#ridge" transform="translate(0 140) scale(1 .44)" opacity=".48"/>
+      <use xlink:href="#ridge" transform="translate(0 168) scale(1 .32)" opacity=".42"/>
+      <use xlink:href="#ridge" transform="translate(0 198) scale(1 .19)" opacity=".35"/>
+    </g>
+    <path d="M460 287 Q606 228 679 209 T808 211 T963 233 T1151 186 T1324 196 V309H460Z" fill="#091627"/>
+    <g stroke="url(#line)" fill="none" opacity=".78">
+      <use xlink:href="#near" stroke-width="2"/>
+      <use xlink:href="#near" transform="translate(0 10)" opacity=".75"/>
+      <use xlink:href="#near" transform="translate(0 22)" opacity=".62"/>
+      <use xlink:href="#near" transform="translate(0 36)" opacity=".5"/>
+      <use xlink:href="#near" transform="translate(0 52)" opacity=".38"/>
+      <use xlink:href="#near" transform="translate(0 70)" opacity=".3"/>
+    </g>
+  </g>
+
+  <g transform="translate(68 67) skewX(-8)" fill="#faf9f2" fill-rule="evenodd">
+    <path id="a" d="M0 88 34 0H64L98 88H74L68 71H29L23 88ZM36 52H61L49 18Z"/>
+    <path d="M107 0H130V36L164 0H193L153 41 195 88H164L130 49V88H107Z"/>
+    <path d="M203 0H226V88H203Z"/>
+    <path d="M244 0H302L324 21V45L307 61 328 88H300L281 63H267V88H244ZM267 19V44H295L301 38V25L295 19Z"/>
+    <use xlink:href="#a" x="333"/>
+    <path d="M441 70H487V88H441Z" fill="#ff9066"/>
+  </g>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace" font-weight="bold" font-size="21" fill="#cfdeeb" letter-spacing="3">
+    <text x="58" y="202">APPLIED AI</text>
+    <text x="236" y="202" fill="#ff9066">/</text>
+    <text x="273" y="202">MOBILE</text>
+    <text x="389" y="202" fill="#ff9066">/</text>
+    <text x="426" y="202">GAMES</text>
+  </g>
+</svg>
