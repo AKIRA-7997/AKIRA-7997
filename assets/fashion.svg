@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 820 92" width="820" height="92" role="img" aria-labelledby="title desc">
+  <title id="title">Fashion-MNIST</title>
+  <desc id="desc">Clothing classification &amp; error analysis</desc>
+  <defs>
+    <clipPath id="edge"><rect width="820" height="92" rx="12"/></clipPath>
+    <linearGradient id="panel" x2="1" y2=".18">
+      <stop stop-color="#0a1526"/>
+      <stop offset=".54" stop-color="#102037"/>
+      <stop offset="1" stop-color="#292447"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#edge)" font-family="Arial, Helvetica, sans-serif">
+    <rect width="820" height="92" fill="url(#panel)"/>
+    <g transform="translate(0 0)">
+      <g transform="translate(51 46) scale(1)">
+        <rect x="-28" y="-28" width="56" height="56" rx="15" fill="#c6acff" fill-opacity=".09" stroke="#c6acff" stroke-opacity=".3"/>
+        <g fill="none" stroke="#c6acff" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" transform="scale(.88)">
+          <path d="M-6-16Q0-6 6-16L12-14 20-4 12 2 10-1V16H-10V-1L-12 2-20-4-12-14Z"/>
+    <path d="M-5 11H5"/>
+        </g>
+      </g>
+      <text x="98" y="40" font-size="22" font-weight="bold" fill="#f8fafc">Fashion-MNIST</text>
+      <text x="98" y="65" font-size="16.5" fill="#c6d5e7">Clothing classification &amp; error analysis</text>
+      <text x="745" y="51" font-size="15" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace" fill="#c6acff" xml:space="preserve">TensorFlow  /  Keras</text>
+      <path d="M-7 7L6-6M-6-6H6V6" transform="translate(786 46)" fill="none" stroke="#c6acff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+    </g>
+    <rect x=".6" y=".6" width="818.8" height="90.8" rx="11.4" stroke="#829bb8" stroke-opacity=".2" fill="none"/>
+  </g>
+</svg>

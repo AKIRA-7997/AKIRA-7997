@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 180" width="360" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">FiTGUY</title>
+  <desc id="desc">Search foods, adjust portions and log meals. Basic chat still works offline. Flutter   /   Firebase   /   Gemini</desc>
+  <defs>
+    <clipPath id="edge"><rect width="360" height="180" rx="12"/></clipPath>
+    <linearGradient id="panel" x2="1" y2=".18">
+      <stop stop-color="#0a1526"/>
+      <stop offset=".54" stop-color="#102037"/>
+      <stop offset="1" stop-color="#261e30"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#edge)" font-family="Arial, Helvetica, sans-serif">
+    <rect width="360" height="180" fill="url(#panel)"/>
+    <defs>
+      <radialGradient id="glow">
+        <stop stop-color="#b04549" stop-opacity=".62"/>
+        <stop offset="1" stop-color="#b04549" stop-opacity="0"/>
+      </radialGradient>
+      <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r=".9" fill="#ffab81" opacity=".22"/>
+      </pattern>
+    </defs>
+    <g transform="translate(288 78) scale(0.48)">
+      <ellipse rx="231" ry="193" fill="url(#glow)"/>
+      <rect x="-192" y="-105" width="370" height="210" fill="url(#dots)"/>
+      <defs>
+        <linearGradient id="heat" x1=".1" y1="0" x2=".75" y2="1">
+          <stop stop-color="#ffe598"/><stop offset=".46" stop-color="#ff9960"/><stop offset="1" stop-color="#fb5067"/>
+        </linearGradient>
+        <linearGradient id="aqua" x2="1" y2="1">
+          <stop stop-color="#9ffce5"/><stop offset="1" stop-color="#34bcbf"/>
+        </linearGradient>
+      </defs>
+      <g fill="none" transform="translate(8 1)">
+        <g stroke="#f69171" opacity=".25">
+          <circle r="128"/><circle r="113"/>
+          <path d="M-162 0H155M0-142V142" stroke-dasharray="1 6"/>
+        </g>
+        <circle r="93" stroke="#e2a9aa" stroke-width="4" stroke-dasharray="1 5.09" opacity=".6"/>
+        <circle r="78" stroke="#522e39" stroke-width="12"/>
+        <circle r="60" stroke="#21384a" stroke-width="9"/>
+        <g stroke-linecap="round" transform="rotate(-90)">
+          <circle r="78" stroke="url(#heat)" stroke-width="12" stroke-dasharray="388 500"/>
+          <circle r="60" stroke="url(#aqua)" stroke-width="9" stroke-dasharray="240 400"/>
+        </g>
+        <path d="M-39 1h20l9-22 15 44L17-5l5 6h17" stroke="#ffecda" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M95-46h28l5-8h15M-107 30h-23l-8 8h-23" stroke="#fb996d" stroke-width="1.3" opacity=".6"/>
+        <g fill="#ffc49b">
+          <circle cx="142" cy="-54" r="3"/><circle cx="-161" cy="38" r="3"/>
+          <path d="M106 46l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM-85-67l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+        </g>
+      </g>
+    </g>
+    <text x="18" y="30" fill="#ffab81" font-size="10.5" font-weight="bold" letter-spacing="1.8">FITNESS COMPANION</text>
+    <text x="17" y="66" fill="#fffaf2" font-weight="bold" font-size="32" letter-spacing="-1">FiTGUY</text>
+    <g fill="#dbe5f1" font-size="15">
+      <text x="18" y="97">Food search, meal logging</text>
+      <text x="18" y="118">and offline chat support.</text>
+    </g>
+    <text x="18" y="157" xml:space="preserve" fill="#ffab81" font-size="12" font-family="Consolas, DejaVu Sans Mono, monospace">Flutter   /   Firebase   /   Gemini</text>
+    <rect x=".6" y=".6" width="358.8" height="178.8" rx="11.4" stroke="#829bb8" stroke-opacity=".2" fill="none"/>
+  </g>
+</svg>
