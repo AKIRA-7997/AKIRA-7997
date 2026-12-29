@@ -40,12 +40,12 @@ I implemented KMP and Rabin–Karp for string matching, Dijkstra’s algorithm f
 ## Games & collaboration
 
 **[DAVE CAN](https://github.com/AKIRA-7997/DAVE_CAN-) · Stealth horror**\
-I programmed [enemy behavior](https://github.com/AKIRA-7997/DAVE_CAN-/blob/main/scripts/enemy.gd) in Godot. Lose a pursuer and it searches your last known position before returning to patrol. I documented the escape mechanics in a [gameplay guide PR](https://github.com/AKIRA-7997/DAVE_CAN-/pull/1).
+I programmed [enemy behavior](https://github.com/AKIRA-7997/DAVE_CAN-/blob/main/scripts/enemy.gd) in Godot. When you break line of sight, the enemy searches your last known position before returning to patrol. My [gameplay guide](https://github.com/AKIRA-7997/DAVE_CAN-/pull/1) covers the escape mechanics.
 
 **DAVE CAN Online · Co-op networking**\
 I wrote a Python WebSocket relay so players can join rooms by code. The host runs the enemies and game logic.
 
-**Other collaborations** · I've contributed to Roblox games and participated in the OpenSwarm. I also host a [shared game jam asset collection](https://github.com/AKIRA-7997/Gaming_Hackathon_assets).
+**Other collaborations** · I've contributed to Roblox games and participated in the OpenSwarm hackathon. I also host a [shared game jam asset collection](https://github.com/AKIRA-7997/Gaming_Hackathon_assets).
 
 ## Project proposals
 
