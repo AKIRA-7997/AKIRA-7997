@@ -1,29 +1,53 @@
-# Gowthaman S.
+## Gowthaman S. · AKIRA
 
-I build Flutter apps, Python backends and games in Godot. I’m studying AI and Data Science at Chennai Institute of Technology (B.Tech, 2029).
+I’m an AI & Data Science student at Chennai Institute of Technology (’29). My focus is backend development. Two of my favorite problems so far have been deciding **when an enemy should stop chasing you** and measuring **how far off a sales forecast can be**.
 
-## Applications
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/AKIRA-7997/DAVE_CAN-"><img src="./images/dave-can.png" width="100%" alt="DAVE CAN ground floor with the guard dog and an enemy near the fireplace"></a>
+<h3><a href="https://github.com/AKIRA-7997/DAVE_CAN-">DAVE CAN</a> · Godot</h3>
+I wrote the enemy logic for a stealth horror game. The enemy patrols, gives chase when it spots the player and searches after losing sight of them.
+<p></p>
+<a href="https://github.com/AKIRA-7997/DAVE_CAN-/blob/main/scripts/enemy.gd">Enemy AI</a> · <a href="https://github.com/AKIRA-7997/DAVE_CAN-/pull/1">Escape mechanics</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/AKIRA-7997/GOODIE_AI"><img src="./images/goodie-ai.png" width="100%" alt="Forecast errors for Random Forest and Decision Tree on 500 held-out examples. The end bins include the tails."></a>
+<h3><a href="https://github.com/AKIRA-7997/GOODIE_AI">GOODIE AI</a> · Python</h3>
+We compared two demand forecasts on 500 held-out examples. On our two-person team, I worked on inventory storage, input validation and Flask API tests.
+<p></p>
+<a href="https://github.com/AKIRA-7997/GOODIE_AI/pull/1">My changes and tests</a>
+</td>
+</tr>
+</table>
 
-**FiTGUY** (private) is a Flutter fitness app with portion-based meal logging, nutrition search through USDA FoodData Central and progress tracking. I used Firestore for meal and chat history and built an offline fallback for Gemini. I’m developing a custom fitness model alongside the app.
+## Apps I’m building
 
-**ETHER** (private) is a local AI assistant built with Python, FastAPI and Ollama. In **Presence**, I used SQLite full-text search to keep conversations searchable across model changes. It supports voice input and asks before running desktop tools. **Ether Essence** combines YouTube playback with visual explanations and graphs.
+**FiTGUY** · `Flutter` `Firestore` `Gemini`  
+I built portion-based meal logging with USDA nutrition data, saved meal and chat history, and a rule-based fallback for offline use. I’m developing a custom fitness model for the app.
 
-## Machine learning and systems
+**ETHER** · `Python` `FastAPI` `Ollama` `SQLite`  
+In **Presence**, I can switch local models and still search past conversations. It takes voice input and asks permission before running desktop tools. **Ether Essence** pairs YouTube playback with explanations and graphs.
 
-- **[GOODIE AI](https://github.com/AKIRA-7997/GOODIE_AI)** — Retail demand forecasting with Flask, scikit-learn and Flutter. On this two-person project, I worked on [inventory storage, input validation and API tests](https://github.com/AKIRA-7997/GOODIE_AI/pull/1).
-- **[FlockVision](https://github.com/AKIRA-7997/FLOCKVISION)** — A farm planning tool for comparing feed costs, broiler weight estimates and profit scenarios. [Forecast tests](https://github.com/AKIRA-7997/FLOCKVISION/blob/main/test/prediction_service_test.dart)
-- **[Fashion-MNIST](https://github.com/AKIRA-7997/WORKSHOP)** — A TensorFlow/Keras classifier with [error analysis](https://github.com/AKIRA-7997/WORKSHOP/blob/main/cnn_image_classifier.py) for high-confidence mistakes.
-- **UniFleet** — I worked on vehicle routing and scheduling for a warehouse simulator using FastAPI, A* and WebSockets.
-- **Python algorithms** — String matching, shortest paths and backtracking implementations.
+*Both repositories are private.*
 
-## Game development
+## More projects and contributions
 
-**[DAVE CAN](https://github.com/AKIRA-7997/DAVE_CAN-)** is a stealth horror game I’m building in Godot. I wrote the [enemy AI](https://github.com/AKIRA-7997/DAVE_CAN-/blob/main/scripts/enemy.gd) for patrol, pursuit and search, and documented the [escape mechanics](https://github.com/AKIRA-7997/DAVE_CAN-/pull/1). For **DAVE CAN Online**, I built a Python WebSocket relay for co-op rooms.
+| Project | My work |
+| --- | --- |
+| [FlockVision](https://github.com/AKIRA-7997/FLOCKVISION) | Compared feed costs, broiler weight and profit scenarios. [Forecast tests](https://github.com/AKIRA-7997/FLOCKVISION/blob/main/test/prediction_service_test.dart) |
+| [Fashion-MNIST](https://github.com/AKIRA-7997/WORKSHOP) | Trained a TensorFlow/Keras classifier and [examined high-confidence mistakes](https://github.com/AKIRA-7997/WORKSHOP/blob/main/cnn_image_classifier.py). |
+| UniFleet | Worked on warehouse vehicle routing and scheduling with A*, FastAPI and WebSockets. |
+| DAVE CAN Online | Built a Python WebSocket relay for co-op rooms. |
+| Python algorithms | Implemented string matching, shortest paths and backtracking. |
 
-I’ve contributed to Roblox games, shared [game jam assets](https://github.com/AKIRA-7997/Gaming_Hackathon_assets) and participated in OpenSwarm.
+I’ve also contributed to Roblox games, shared [game jam assets](https://github.com/AKIRA-7997/Gaming_Hackathon_assets) and participated in OpenSwarm.
 
-## Project proposals
+<details>
+<summary>Hackathon and coursework proposals</summary>
 
 - **StallGuard** (K! Hacks) — Payment status tracking and duplicate payment warnings for UPI.
 - **Smart Farming Assistant** (Smart India Hackathon) — Crop disease risk mapping from field sensor data and images.
 - **Hackathon Tracker** — Deadline and status extraction from event emails.
+
+</details>
