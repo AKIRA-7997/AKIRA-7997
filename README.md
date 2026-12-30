@@ -37,11 +37,10 @@ In **Presence**, I can switch local models and still search past conversations. 
 | --- | --- |
 | [FlockVision](https://github.com/AKIRA-7997/FLOCKVISION) | Compared feed costs, broiler weight and profit scenarios. [Forecast tests](https://github.com/AKIRA-7997/FLOCKVISION/blob/main/test/prediction_service_test.dart) |
 | [Fashion-MNIST](https://github.com/AKIRA-7997/WORKSHOP) | Trained a TensorFlow/Keras classifier and [examined high-confidence mistakes](https://github.com/AKIRA-7997/WORKSHOP/blob/main/cnn_image_classifier.py). |
-| UniFleet | Worked on warehouse vehicle routing and scheduling with A*, FastAPI and WebSockets. |
 | DAVE CAN Online | Built a Python WebSocket relay for co-op rooms. |
 | Python algorithms | Implemented string matching, shortest paths and backtracking. |
 
-I’ve also contributed to Roblox games, shared [game jam assets](https://github.com/AKIRA-7997/Gaming_Hackathon_assets) and participated in OpenSwarm.
+I’ve also contributed to Roblox games and participated in OpenSwarm.
 
 <details>
 <summary>Hackathon and coursework proposals</summary>
