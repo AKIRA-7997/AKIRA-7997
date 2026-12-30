@@ -16,7 +16,7 @@ I wrote the enemy logic for a stealth horror game. The enemy patrols, gives chas
 <h3><a href="https://github.com/AKIRA-7997/GOODIE_AI">GOODIE AI</a> · Python</h3>
 We compared two demand forecasts on 500 held-out examples. On our two-person team, I worked on inventory storage, input validation and Flask API tests.
 <p></p>
-<a href="https://github.com/AKIRA-7997/GOODIE_AI/pull/1">My changes and tests</a>
+<a href="https://github.com/AKIRA-7997/GOODIE_AI/pull/1">My changes and tests</a> · <a href="https://github.com/AKIRA-7997/GOODIE_AI/blob/main/backend/train_model.py">Training code</a>
 </td>
 </tr>
 </table>
@@ -24,12 +24,12 @@ We compared two demand forecasts on 500 held-out examples. On our two-person tea
 ## Apps I’m building
 
 **FiTGUY** · `Flutter` `Firestore` `Gemini`  
-I built portion-based meal logging with USDA nutrition data, saved meal and chat history, and a rule-based fallback for offline use. I’m developing a custom fitness model for the app.
+I built portion-based meal logging with USDA nutrition data, saved meal and chat history, and a rule-based fallback for offline use. For FiTGUY V2, I’m experimenting with a rank-16 LoRA adapter for Qwen2.5-0.5B-Instruct.
 
 **ETHER** · `Python` `FastAPI` `Ollama` `SQLite`  
 In **Presence**, I can switch local models and still search past conversations. It takes voice input and asks permission before running desktop tools. **Ether Essence** pairs YouTube playback with explanations and graphs.
 
-*Both repositories are private.*
+*The app and model repositories are private.*
 
 ## More projects and contributions
 
@@ -37,8 +37,8 @@ In **Presence**, I can switch local models and still search past conversations. 
 | --- | --- |
 | [FlockVision](https://github.com/AKIRA-7997/FLOCKVISION) | Compared feed costs, broiler weight and profit scenarios. [Forecast tests](https://github.com/AKIRA-7997/FLOCKVISION/blob/main/test/prediction_service_test.dart) |
 | [Fashion-MNIST](https://github.com/AKIRA-7997/WORKSHOP) | Trained a TensorFlow/Keras classifier and [examined high-confidence mistakes](https://github.com/AKIRA-7997/WORKSHOP/blob/main/cnn_image_classifier.py). |
-| DAVE CAN Online | Built a Python WebSocket relay for co-op rooms. |
-| Python algorithms | Implemented string matching, shortest paths and backtracking. |
+| DAVE CAN Online | Built a Python WebSocket relay for co-op rooms and tested two-way packet routing and disconnects. |
+| Python algorithms | Implemented ten exercises covering search, graph algorithms, dynamic programming and backtracking. |
 
 I’ve also contributed to Roblox games and participated in OpenSwarm.
 
